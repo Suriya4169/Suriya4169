@@ -101,23 +101,6 @@
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Suriya4169&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Suriya's GitHub stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suriya4169&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Suriya4169&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Suriya4169&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="95%" alt="Contribution Graph" />
-</p>
-
----
-
 ### 📬 Connect
 
 <p align="center">
